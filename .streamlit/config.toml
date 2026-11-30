@@ -1,0 +1,7 @@
+# Tema claro fixo: os gráficos têm fundo branco e o projetor da apresentação lê melhor.
+[theme]
+base = "light"
+primaryColor = "#1E8FFF"
+
+[browser]
+gatherUsageStats = false

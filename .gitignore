@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+HANDOFF.md
+# Material do professor: não redistribuir em repositório público
+00-apresentacao.pdf
