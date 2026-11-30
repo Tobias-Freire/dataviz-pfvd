@@ -98,7 +98,7 @@
 - [x] Check: `.venv/bin/pytest -q` passa por completo
 - [x] Check: `git ls-files dados/ | wc -l` devolve 11
 - [x] Check: um clone numa pasta temporária segue o README e o painel sobe (simulado: cópia só com os arquivos versionáveis, 57 testes passaram; o clone real depende do push)
-- [ ] Tobias: criar o repositório no GitHub e fazer o push (ação externa, fica com o Tobias)
+- [x] Tobias: criar o repositório no GitHub e fazer o push (enviado para origin/main)
 
 ## Parte 8: Apresentação
 
